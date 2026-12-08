@@ -5,7 +5,7 @@
     "start": "2026-10-01",
     "end": "2027-02-21"
   },
-  "publishedAt": "2026-11-19T23:50:17.911Z",
+  "publishedAt": "2026-12-08T14:21:02.446Z",
   "events": [
     {
       "id": "6274df0c7b49726e888c",
@@ -1506,7 +1506,8 @@
       "room": "F Kopenhaga",
       "instructor": "mgr Sylwia Pradel",
       "notes": "",
-      "sourceUrl": "https://harmonogram.krakow.ideis.pl/Plany/PlanyTokow/1000"
+      "sourceUrl": "https://harmonogram.krakow.ideis.pl/Plany/PlanyTokow/1000",
+      "status": "cancelled"
     },
     {
       "id": "4f66a60538dda4d0f1a8",
@@ -1973,6 +1974,19 @@
       "group": "cw/3/ZS",
       "room": "F San Diego",
       "instructor": "mgr Karolina Łagodzka-Dubikowska",
+      "notes": "",
+      "sourceUrl": "https://harmonogram.krakow.ideis.pl/Plany/PlanyTokow/1000"
+    },
+    {
+      "id": "607d766a51f804fa51a0",
+      "date": "2027-01-28",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "title": "Język angielski",
+      "type": "exercise",
+      "group": "2 angPrad B1+/3/ZS",
+      "room": "F Kopenhaga",
+      "instructor": "mgr Sylwia Pradel",
       "notes": "",
       "sourceUrl": "https://harmonogram.krakow.ideis.pl/Plany/PlanyTokow/1000"
     },
